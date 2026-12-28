@@ -1,0 +1,12 @@
+Thiết bị: mps
+Đã tải tokenizer (1418 token)
+Dữ liệu: 9,622,742 ký tự -> 2,334,226 token (nén 4.1x)
+Mô hình: 11.19 triệu tham số (6 lớp, 6 đầu, 384 chiều, ngữ cảnh 256)
+[    0] loss train 7.301 | val 7.301 | 5s
+        Thử: 'Thủ đô của Pháp là gì?' -> ' chỉnhử vựcọcứch bằ nhấttent'
+[  250] loss train 0.181 | val 0.176 | 80s
+        Thử: 'Thủ đô của Pháp là gì?' -> 'Thủ đô của Pháp là Paris nhé.'
+[  500] loss train 0.115 | val 0.113 | 147s
+        Thử: 'Thủ đô của Pháp là gì?' -> 'Thủ đô của Pháp là Paris.'
+[  750] loss train 0.097 | val 0.096 | 214s
+        Thử: 'Thủ đô của Pháp là gì?' -> 'Paris là thủ đô của Pháp.'

@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+# File runtime do extension VS Code tự sinh
+.github/modernize/
